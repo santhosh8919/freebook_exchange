@@ -42,6 +42,37 @@ A beginner-friendly MERN application for sharing free books with a local communi
    npm run dev
    ```
 
+
+## 🔑 Demo Login Credentials
+
+Use the following demo accounts to test the FreeBook Exchange application.
+
+### 👤 Outside Users
+
+| Email | Password |
+|---|---|
+| santhosh_outsideuser_01@gmail.com | `Outside@1` |
+| santhosh_outsideuser_02@gmail.com | `Outside@2` |
+
+### 🎓 College Users
+
+| Email | Password |
+|---|---|
+| Santhosh_collegeuser_01@gmail.com | `College@1` |
+| Santhosh_collegeuser_02@gmail.com | `College@2` |
+
+### 🔐 Admin Account
+
+| Field | Value |
+|---|---|
+| Email | `admin@example.com` |
+| Password | SivXHAWitJLaV0BUq-E4dTx7PlkAE9Wx |
+
+**Note:** These are demo accounts intended for testing and demonstration purposes only. Do not use these credentials for real accounts or production deployments.
+
+MONGODB_URI=mongodb+srv://mudavathsanthosh883:santhosh8919@hope.dqejrib.mongodb.net/freebook_exchange?retryWrites=true&w=majority
+
+
 8. Open the Vite URL shown in the terminal (normally `http://localhost:5173`). Register a College or Outside account to use the member features. Use the Admin link and the seeded credentials for the admin workspace.
 
 The backend uses `http://localhost:5000` by default. If you change the frontend URL, set `CLIENT_URL` in `backend/.env`. Optional frontend overrides can be set in `frontend/.env.local` as `VITE_API_URL` and `VITE_SOCKET_URL`.
