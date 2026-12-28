@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #17352d;
+  background: #faf9f5;
+  font-synthesis: none;
+  --page-bg: #faf9f5;
+  --surface: #ffffff;
+  --surface-muted: #f5f7f3;
+  --text-primary: #17352d;
+  --text-secondary: #718278;
+  --border: #dce5dd;
+  --moss: #e6efe8;
+  --forest: #235b48;
+}
+
+html.dark {
+  --page-bg: #101913;
+  --surface: #16231c;
+  --surface-muted: #1b2b23;
+  --text-primary: #edf5ef;
+  --text-secondary: #aab9af;
+  --border: #34483d;
+  --moss: #26382f;
+  --forest: #86b79d;
+}
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select, textarea { font: inherit; }
+button { transition: background-color .16s ease, color .16s ease, transform .16s ease; }
+button:active { transform: translateY(1px); }
+::selection { background: #d4e7d8; color: #17352d; }
+.display-font { font-family: 'Playfair Display', Georgia, serif; }
+.scrollbar-thin::-webkit-scrollbar { width: 5px; height: 5px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd8cd; border-radius: 8px; }
+
+html.dark body {
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+html.dark [class*="bg-cream"] { background-color: var(--page-bg) !important; }
+html.dark [class*="bg-white"] { background-color: var(--surface) !important; }
+html.dark [class*="bg-moss"] { background-color: var(--moss) !important; }
+html.dark .bg-forest { background-color: #2f6753 !important; }
+html.dark .text-ink { color: var(--text-primary) !important; }
+html.dark .text-forest { color: #9bc9ad !important; }
+html.dark .text-white { color: #edf5ef; }
+html.dark [class*="text-[#"] { color: var(--text-secondary) !important; }
+html.dark [class*="border-[#"] { border-color: var(--border) !important; }
+html.dark [class*="bg-[#"] { background-color: var(--surface-muted) !important; }
+
+html.dark input,
+html.dark select,
+html.dark textarea {
+  background-color: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+  color-scheme: dark;
+}
+
+html.dark input::placeholder,
+html.dark textarea::placeholder {
+  color: #8fa397;
+}
+
+html.dark .shadow-soft {
+  box-shadow: 0 14px 45px rgba(0, 0, 0, .28);
+}
+
+html.dark option {
+  background: var(--surface);
+  color: var(--text-primary);
+}
